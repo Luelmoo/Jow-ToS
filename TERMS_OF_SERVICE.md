@@ -2,7 +2,7 @@
 
 **Última actualización:** 13 de agosto de 2026
 
-Estos Términos de Servicio ("Términos") regulan el uso de **[NOMBRE DEL BOT]** ("el Bot", "el Servicio", "nosotros" o "nuestro"), un bot de Discord que actualmente ofrece funcionalidades relacionadas con reproducción y gestión de música y que podrá incorporar funcionalidades adicionales en el futuro.
+Estos Términos de Servicio ("Términos") regulan el uso de **Jow** ("el Bot", "el Servicio", "nosotros" o "nuestro"), un bot de Discord que actualmente ofrece funcionalidades relacionadas con reproducción y gestión de música y que podrá incorporar funcionalidades adicionales en el futuro.
 
 Al añadir, invitar, utilizar o interactuar con el Bot, usted acepta estos Términos. Si no está de acuerdo con ellos, deberá dejar de utilizar el Bot y, cuando corresponda, retirarlo de sus servidores.
 
@@ -249,9 +249,8 @@ Cuando una modificación sea importante, el proyecto podrá anunciarla mediante 
 
 Para preguntas, reportes de errores, cuestiones relacionadas con estos Términos o solicitudes relacionadas con el Servicio, puede contactarse al equipo mediante:
 
-- **GitHub:** [ENLACE AL REPOSITORIO]
-- **Servidor de soporte:** [ENLACE AL SERVIDOR DE DISCORD]
-- **Correo electrónico:** [CORREO DE CONTACTO]
+- **Servidor de soporte:** https://discord.gg/Qvqk5kzrfP
+- **Correo electrónico:** crazyboyzstudio@gmail.com
 
 ---
 
@@ -282,4 +281,4 @@ Si el proyecto establece posteriormente una jurisdicción específica, esta secc
 **Versión:** 1.0.0  
 **Última actualización:** 13 de agosto de 2026
 
-Al utilizar **[NOMBRE DEL BOT]**, usted reconoce haber leído y aceptado estos Términos de Servicio.
+Al utilizar **Jow**, usted reconoce haber leído y aceptado estos Términos de Servicio.
